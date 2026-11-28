@@ -177,7 +177,31 @@ const links = [
     en: "Car License Renewal",
   },
   url: "https://www.gov.il/he/service/car_licence_renewal",
-}
+},
+{
+  slug: "mda-payment",
+  group: "gov",
+  label: "دفع فاتورة نجمة داود الحمراء (מד״א)",
+  translations: {
+    ar: "دفع فاتورة نجمة داود الحمراء (מד״א)",
+    he: "תשלום חשבון מד״א",
+    en: "Pay a Magen David Adom (MDA) bill",
+  },
+  url: "https://www.mdais.org/tashlum",
+  keywords: "دفع فاتورة اسعاف מדא מגן דוד אדום Magen David Adom ambulance bill payment",
+},
+{
+  slug: "foreign-driving-license",
+  group: "gov",
+  label: "معلومات حول رخصة القيادة للأجانب",
+  translations: {
+    ar: "معلومات حول رخصة القيادة للأجانب",
+    he: "הפסקת הדפסת רישיונות נהיגה לאוכלוסיות זרות",
+    en: "Driving license information for foreign residents",
+  },
+  url: "https://www.gov.il/he/pages/discontinuation-of-license-printing-for-foreign-populations",
+  keywords: "رخصة قيادة أجانب رخصة قيادة إسرائيل driving license foreign residents רישיון נהיגה",
+},
 ];
 
 export default links;
